@@ -2,9 +2,9 @@ Hi there 👋 , its a NiranJan bro
 
 ⚡Fun facts: I turn errors into lessons and ideas into code!
 
-Dream big.  
-Code small.  
-Build something awesome✨
+The more you dive 
+the more you know  but in reality
+you lost 🖤
 
 ### 🌐 Socials:
 
