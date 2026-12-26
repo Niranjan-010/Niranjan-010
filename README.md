@@ -1,7 +1,11 @@
-Hi there 👋 , its a NiranJan bro
-
-⚡Fun facts: I turn errors into lessons and ideas into code!
 ### ABOUT
+
+Hi there 👋 , its a NiranJan bro <br>
+
+I turn errors into lessons and ideas into code!
+
+###Fact
+
 The more you dive <br>
 the more you know  but in reality <br>
 you lost 🖤 <br>
