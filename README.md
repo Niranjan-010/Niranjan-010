@@ -34,12 +34,12 @@
 ## `> WHOAMI`
 
 ```text
-┌──(niranjan㉿github)-[~]
+┌──(niranjan$bro)-[~]
 └─$ whoami
 
 Name       : Niranjan Khanal
 Role       : Computer Engineering Student
-Location   : Nepal
+Location   : Kathmandu,Nepal
 Interests  : Cybersecurity, Software Development, AI / ML
 Mindset    : Learn • Build • Break • Secure • Improve
 ```
@@ -82,14 +82,6 @@ Mindset    : Learn • Build • Break • Secure • Improve
 
 ---
 
-## `> FEATURED_PROJECTS`
-
-| Project | Description | Stack |
-|---|---|---|
-| [Biraj Free Fire Bot](https://github.com/Niranjan-010/biraj-ff-bot) | Telegram bot project for automating a game top-up workflow. | Python, Telegram Bot API |
-| [More projects](https://github.com/Niranjan-010?tab=repositories) | Explore my repositories and ongoing experiments. | Various |
-
----
 
 ## `> GITHUB_INTELLIGENCE`
 
